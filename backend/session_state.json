@@ -1,0 +1,59 @@
+{
+  "cookies": [
+    {
+      "name": "__cf_ob",
+      "value": "%5B%22a63982ee7d09f977%22%2C%7B%22cb%22%3A%7B%22cC%22%3A0%2C%22xC%22%3A0%2C%22pC%22%3A0%2C%22sC%22%3A0%2C%22cL%22%3A%5B%5D%7D%2C%22f%22%3A%7B%22t%22%3A%5B%7B%22e%22%3A1%2C%22el%22%3A%22button%5Bbutton%5D%23account-btn%22%2C%22ts%22%3A11471%7D%5D%2C%22s%22%3A%5B%5B1%2C3%2C3%2C1%2C0%2C1%2C11471%5D%2C%5B0%2C0%2C3%2C1%2C0%2C2%2C16954.1%5D%5D%7D%2C%22k%22%3A%7B%22t%22%3A%5B%5D%7D%2C%22n%22%3A%7B%22t%22%3A%5B%7B%22p%22%3A%22%2F%22%2C%22t%22%3A%22be09f1f696ce12def789c6f524abb12a%22%2C%22nT%22%3A%22navigate%22%2C%22r%22%3A%22%22%2C%22ts%22%3A1951.0999999999985%2C%22dw%22%3A15003.100000000002%7D%5D%7D%2C%22ptr%22%3A%7B%22pt%22%3A0%2C%22l%22%3A%5B%5B6%2C0%2C0%2C11458.8%5D%2C%5B0%2C1605.030029296875%2C34%2C11459.3%5D%2C%5B1%2C1605.030029296875%2C34%2C11467.8%2C%22span%23account-label%22%2C1604%2C25%2C31%2C19%5D%2C%5B2%2C1605.030029296875%2C34%2C11472.599999999999%5D%5D%2C%22tr%22%3Afalse%7D%2C%22v%22%3A%7B%22vH%22%3A0%2C%22vV%22%3A15267.500000000002%2C%22vC%22%3A0%2C%22fO%22%3A0%2C%22fI%22%3A0%7D%2C%22_to%22%3A1796205908184.9%2C%22_ti%22%3A%2235699da6-94b8-4707-b091-cf4d39fd3c67%22%2C%22_tsrc%22%3A%22new%22%7D%5D",
+      "domain": "itinero.company",
+      "path": "/cdn-cgi/challenge-platform",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://itinero.company",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "g_state",
+      "value": "{\"i_l\":0,\"i_ll\":1796205720758,\"i_b\":\"OKQsxaEt4d2qdLwV9sd2pCaiZHa2s2DU4Db51mYToow\",\"i_e\":{\"enable_itp_optimization\":24},\"i_et\":1796205720758}",
+      "domain": "itinero.company",
+      "path": "/",
+      "expires": 1811757720,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "itinero_session",
+      "value": "itn_4vHSkUOlLdy8VaoiNOfXRbV833skPVAYV27pvi3nucI",
+      "domain": "itinero.company",
+      "path": "/",
+      "expires": 1798797914.437064,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "itinero_session_hint",
+      "value": "1",
+      "domain": "itinero.company",
+      "path": "/",
+      "expires": 1798797914.437225,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "cf_clearance",
+      "value": "Cv9yY_TbZ9LoMAhFja6KFsaknLU5EH8ExtTxpI0F4f-nYbBd7zm1C8PHtDJjASIQFKCxIFey5tdWnw4FcGvXSuYwyl7cbrfew52BaRhvTD7XvAMDtm7aEppm4h1z8YXRNtB8b1xJ939nKoXsC9ylIdvcrKyLpmitZ7JmVgUTsz276-ycqo-3zCd97u8NRRbJ1qThM-H3LptIKi9Sp-Q86bJh-KX4MJZUK3OQH3uhYAp5dSGJxWtjhS-SyofqN2qBHNpbG6raklKa2dPAFK8VuErUNl85YgK8DgsJm9Qq_OggsIM3zkg3xy_01ddCaClGyrWxMs8aZ9BBKZ8Eb6vEHC3ln-onisxrBYji9rvWeoI2Zdk8Fzg8qpKu5gW1y0A1WE63KlLIUa8vfX3XQbnu9JPgQK_SVrj4hIUOJOX9w0tjEYjwFB4Tc8iZb9PmY5DN8KRNR__xNw",
+      "domain": ".itinero.company",
+      "path": "/",
+      "expires": 1827741910.09662,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://itinero.company",
+      "_crHasCrossSiteAncestor": false
+    }
+  ],
+  "origins": []
+}
